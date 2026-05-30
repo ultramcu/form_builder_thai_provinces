@@ -1,0 +1,29 @@
+name: form_builder_thai_provinces
+description: >-
+  A flutter_form_builder field for picking a Thai province/district/subdistrict
+  address (cascading dropdowns or type-ahead), with two-way value sync.
+version: 0.1.0
+repository: https://github.com/ultramcu/form_builder_thai_provinces
+homepage: https://github.com/ultramcu/form_builder_thai_provinces
+issue_tracker: https://github.com/ultramcu/form_builder_thai_provinces/issues
+topics:
+  - thai
+  - address
+  - flutter-form-builder
+  - forms
+  - thailand
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_form_builder: ^10.3.0
+  thai_provinces_flutter: ^0.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

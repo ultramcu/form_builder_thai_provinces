@@ -1,0 +1,23 @@
+name: form_builder_thai_provinces_example
+description: A minimal example app for form_builder_thai_provinces.
+publish_to: none
+version: 1.0.0
+
+environment:
+  sdk: ">=3.10.0 <4.0.0"
+  flutter: ">=3.38.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_form_builder: ^10.3.0
+  form_builder_thai_provinces:
+    path: ../
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
